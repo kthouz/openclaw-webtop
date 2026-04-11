@@ -1,1 +1,8 @@
 **/*.tar.gz
+research/*.pdf
+image/*
+scratch.md
+
+# Intentionally tracked (not ignored):
+# .devcontainer/devcontainer.json  - Codespace auto-start config
+# docker/init-workspace.sh         - Container init script for permissions + skills

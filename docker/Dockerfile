@@ -30,5 +30,8 @@ RUN echo "rm -rf /config/.npm" >> /custom-cont-init.d/init-openclaw.sh && \
     echo "chown abc:abc -R  /usr/local/bin &" >> /custom-cont-init.d/init-openclaw.sh && \
     chmod +x /custom-cont-init.d/init-openclaw.sh
 
+COPY --chown=abc:abc init-workspace.sh /custom-cont-init.d/init-workspace.sh
+RUN chmod +x /custom-cont-init.d/init-workspace.sh
+
 EXPOSE 11434
 
